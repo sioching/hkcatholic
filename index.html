@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>常用工具 · Handy Tools</title>
+<style>
+  :root {
+    --paper: #f3f1f6;
+    --ink: #2a2433;
+    --muted: #6b6477;
+    --line: #d9d4e2;
+    --surface: #ffffff;
+    --accent: #5b3f8c;
+    --accent-ink: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #1c1824;
+      --ink: #ece8f3;
+      --muted: #a39cb3;
+      --line: #3a3348;
+      --surface: #262033;
+      --accent: #b79cf0;
+      --accent-ink: #1c1824;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Noto Serif TC", "Songti TC", "PingFang TC", "Microsoft JhengHei", Georgia, serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 34rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 4rem;
+  }
+  h1 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0 0 0.25rem;
+    letter-spacing: 0.04em;
+  }
+  .sub {
+    margin: 0 0 2rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  li { border-bottom: 1px solid var(--line); }
+  a {
+    display: block;
+    padding: 1.1rem 0.25rem;
+    color: inherit;
+    text-decoration: none;
+  }
+  a:hover .title { color: var(--accent); }
+  a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  .title { display: block; font-size: 1.2rem; font-weight: 600; }
+  .desc { display: block; color: var(--muted); font-size: 0.9rem; margin-top: 0.15rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>常用工具</h1>
+  <p class="sub">Handy tools for prayer and Mass</p>
+  <ul>
+    <li>
+      <a href="https://0jrsej3krf.execute-api.eu-west-2.amazonaws.com/default/rosary" target="_blank" rel="noopener">
+        <span class="title">玫瑰經 (香港單張版)</span>
+        <span class="desc">Rosary, Hong Kong leaflet version</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://0ntmhxytaa.execute-api.eu-west-2.amazonaws.com/default/orderofmass" target="_blank" rel="noopener">
+        <span class="title">Order of Mass (UK)</span>
+        <span class="desc">The order of Mass for England and Wales</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://ic42q47fcj.execute-api.eu-west-2.amazonaws.com/default/missal" target="_blank" rel="noopener">
+        <span class="title">彌撒單張 (經常更新)</span>
+        <span class="desc">Mass leaflet, updated regularly</span>
+      </a>
+    </li>
+  </ul>
+</main>
+</body>
+</html>
